@@ -4,7 +4,7 @@
 
 Track a production budget from the first quote to the final invoice. Import expense rows, calculate the difference between planned and actual spending, then turn the result into a chart without leaving the browser.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Spreadsheet Editor for free in your browser.
 
 ![Social media content calendar workbook with the cell grid, formula bar and status dropdowns](https://github.com/user-attachments/assets/e3c30a91-499f-4d21-8576-603968f8ad35)
 
