@@ -6,6 +6,10 @@ Track a production budget from the first quote to the final invoice. Import expe
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Social media content calendar workbook with the cell grid, formula bar and status dropdowns](https://github.com/user-attachments/assets/e3c30a91-499f-4d21-8576-603968f8ad35)
+
+*Social media content calendar workbook with the cell grid, formula bar and status dropdowns.*
+
 ## Build a budget that flags overspending
 
 1. Enter `Category`, `Budget`, `Actual` and `Over budget` in cells A1 through D1.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Fill the formula down as you add expenses. A negative result means the item came in under budget.
 4. Create a pivot table grouped by category and chart the totals to see where spending changed.
 
-## Tools and features
+## Online spreadsheet formulas, charts and data tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Set identifiers such as `00124` to text during import. Once a column is read as numbers, leading zeros can disappear.
+
+## What you can make
+
+Build a production budget, content calendar or inventory tracker. Keep the raw data on one sheet and add a separate sheet for charts, pivots or summaries.
+
+## Common questions
+
+### Can I edit Excel files in the browser?
+
+Yes. Open a supported workbook such as XLSX, adjust the cells and export a copy. Use the native project for editable pivot or chart settings that may change in other formats.
+
+### Can I convert CSV data into a chart?
+
+Yes. Preview the CSV delimiter and column types, select the imported range and insert a chart. Check that dates and identifiers imported in the intended format.
 
 ---
 
